@@ -36,9 +36,9 @@ Papers
 If you find this library useful, please cite ([download bib](citations.bib)):  
 
 - **Medical Image Imputation from Image Collections**  
-[A.V. Dalca](http://adalca.mit.edu), [K.L. Bouman](https://people.csail.mit.edu/klbouman/), [W.T. Freeman](https://billf.mit.edu/), [M.R. Sabuncu](http://sabuncu.engineering.cornell.edu/), [N.S. Rost](https://www.massgeneral.org/doctors/doctor.aspx?id=17477), [P. Golland](https://people.csail.mit.edu/polina/)  
+[A.V. Dalca](https://adalca.github.io/), [K.L. Bouman](https://people.csail.mit.edu/klbouman/), [W.T. Freeman](https://billf.mit.edu/), [M.R. Sabuncu](http://sabuncu.engineering.cornell.edu/), [N.S. Rost](https://www.massgeneral.org/doctors/doctor.aspx?id=17477), [P. Golland](https://people.csail.mit.edu/polina/)  
 IEEE TMI: Transactions on Medical Imaging 38.2 (2019): 504-514. eprint [arXiv:1808.05732](https://arxiv.org/abs/1808.05732)  
 
 - **Population Based Image Imputation**  
-[A.V. Dalca](http://adalca.mit.edu), [K.L. Bouman](https://people.csail.mit.edu/klbouman/), [W.T. Freeman](https://billf.mit.edu/), [M.R. Sabuncu](http://sabuncu.engineering.cornell.edu/), [N.S. Rost](https://www.massgeneral.org/doctors/doctor.aspx?id=17477), [P. Golland](https://people.csail.mit.edu/polina/)  
+[A.V. Dalca](https://adalca.github.io/), [K.L. Bouman](https://people.csail.mit.edu/klbouman/), [W.T. Freeman](https://billf.mit.edu/), [M.R. Sabuncu](http://sabuncu.engineering.cornell.edu/), [N.S. Rost](https://www.massgeneral.org/doctors/doctor.aspx?id=17477), [P. Golland](https://people.csail.mit.edu/polina/)  
 In Proc. IPMI: International Conference on Information Processing and Medical Imaging. LNCS 10265, pp 1-13. 2017. 
